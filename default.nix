@@ -1,4 +1,8 @@
-{ nixpkgs ? import ./nixpkgs.nix, pkgs ? import nixpkgs { }, version ? "dev", }:
+{
+  nixpkgs ? import ./nixpkgs.nix,
+  pkgs ? import nixpkgs { },
+  version ? "dev",
+}:
 
 pkgs.buildGoModule {
   name = "shelob-${version}";
@@ -6,5 +10,5 @@ pkgs.buildGoModule {
 
   src = pkgs.nix-gitignore.gitignoreSource [ ] ./.;
 
-  vendorHash = "sha256-C9fukLjussA0UQ5/3H2ijpnWYr43N436byYrysDc2Ms=";
+  vendorHash = "sha256-bzOzuxxdKCP8cn5PdxsHg128QnKgH6Z72Ql8kO9m2E8=";
 }
